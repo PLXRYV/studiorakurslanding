@@ -1,0 +1,43 @@
+@use "/src/style/variables/breakpoints.scss" as *;
+
+@mixin desk-m {
+    @media (max-width: $desk-m){
+        @content;
+    }
+}
+
+@mixin desk-sm {
+    @media (max-width: $desk-sm){
+        @content;
+    }
+}
+
+@mixin tab-md {
+    @media (max-width: $tab-md){
+        @content;
+    }
+}
+
+@mixin tab-m {
+    @media (max-width: $tab-m){
+        @content;
+    }
+}
+
+@mixin tab-sm {
+    @media (max-width: $tab-sm){
+        @content;
+    }
+}
+
+@mixin mob-m {
+    @media (max-width: $mob-m){
+        @content;
+    }
+}
+
+@mixin mob-sm {
+    @media (max-width: $mob-sm){
+        @content;
+    }
+}

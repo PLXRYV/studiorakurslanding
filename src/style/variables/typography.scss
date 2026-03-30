@@ -1,0 +1,31 @@
+@use "/src/style/mixins.scss" as*;
+
+:root {
+    --font-weight-bold: 700;
+    --size-xxl: 80px;
+    --font-weight-regular: 400;
+    --size-xl: 40px;
+    --size-l: 30px;
+    --size-2xm:25px;
+    --size-2m: 20px;
+    --font-weight-m: 300;
+    --size-m: 16px;
+    --size-2s: 14px;
+    --size-s: 12px;
+    --size-xs: 8px;
+
+    @include tab-md {
+        --size-xxl: 60px;
+        --size-xl: 35px;
+        --size-2m: 14px;
+        --size-2xm: 16px;
+    }
+
+    @include tab-m {
+        --size-xxl:55px;
+    }
+
+    @include tab-sm {
+        --size-xxl:40px;
+    }
+}

@@ -1,0 +1,74 @@
+@use "/src/style/globals/index.scss" as *;
+@use "/src/style/variables/index.scss" as *;
+@use "/src/style/mixins.scss" as *;
+
+body {
+    background-color: var(--colors-black);
+    font-family: "Comfortaa", sans-serif;
+    color: var(--colors-gray);
+    font-size: var(--size-m);
+    line-height: 150%;
+    font-weight: var(--font-weight-regular);
+    overflow-x: hidden;
+    &.no-scroll {
+        overflow: hidden;
+    }
+}
+
+section {
+    background-color: var(--colors-white);
+}
+
+a{
+    color: var(--colors-white);
+    cursor: pointer;
+}
+
+.wrapper {
+    max-width: 1920px;
+    margin: 0 auto;
+}
+
+.container {
+    max-width: 1230px;
+    padding: 0 var(--paddings-2xs);
+    margin: 0 auto;
+}
+
+button {
+    cursor: pointer;
+    padding: var(--paddings-2xs) var(--paddings-xs);
+    background-color: var(--colors-primary);
+    color: var(--colors-white);
+    font-weight: var(--font-weight-bold);
+    border-radius: var(--roundings-btns);
+}
+
+.title {
+    padding-bottom: var(--paddings-xs);
+    font-family: 'Great Vibes';
+    font-size: var(--size-xl);
+    color: var(--colors-primary);
+}
+
+.rectangle{
+    height: 4px;
+    width:115px;
+    background-color: var(--colors-primary);
+    border-radius: var(--roundings-rect);
+    }
+
+.horizon__rectangle {
+    transform: translateY(20px);
+    height: 1px;
+    width: 460px;
+    background-color: var(--colors-white);
+    border-radius: var(--roundings-rect);
+    @include tab-sm {
+        width: 375px;
+    }
+    @include mob-m {
+        width: 310px;
+    }
+}
+

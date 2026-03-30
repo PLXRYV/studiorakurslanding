@@ -1,0 +1,172 @@
+@use "/src/style/mixins.scss" as*;
+
+.price {
+    padding: var(--paddings-section) 0 var(--paddings-section);
+    &__title {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-bottom: var(--paddings-section);
+    }   
+    &__container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+.price {
+    &__pass {
+        height:505px;
+        width:420px;
+        border: 1px solid var(--colors-black);
+        transition: 0.4s ease;
+        &:hover {
+            transform: scale(1.1);
+            border: none;
+        }
+        &-card-name {
+            display: flex;
+            justify-content: center;
+            padding: var(--paddings-l) 0; 
+            border-bottom: 1px solid var(--colors-black);
+        }
+        &-card-value{
+            display: flex;
+            justify-content: center;
+            padding: var(--paddings-l) 0; 
+            border-bottom: 1px solid var(--colors-black);
+        }
+        &-card-description{
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            padding: var(--paddings-xl) var(--paddings-xs);
+            gap: var(--spacings-xs);
+        }
+        &-card-button {
+            display: flex;
+            justify-content: center;
+            padding: var(--paddings-xl) var(--paddings-xl) var(--paddings-xl);
+        }
+
+        @include tab-md {
+            height: 450px;
+            width: 320px;
+        }
+    }
+    
+    &__cards-box {
+        max-width: 890px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto auto;
+        gap: var(--spacings-xl);
+        
+        @include tab-md {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding-bottom: var(--paddings-2xxl);
+        }
+    }
+}
+
+.price {
+    &__name {
+        font-family: "Great Vibes";
+        font-size: var(--size-xl);
+        color: var(--colors-primary);
+    }
+    &__value {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        font-size: var(--size-2xm);
+        font-weight: var(--font-weight-bold);
+        color: var(--colors-black);
+            span {
+                font-size: var(--size-m);
+            }
+    }
+    &__description {
+        color: var(--colors-black);
+        font-size: var(--size-2m);
+        &-box {
+            display: flex;
+            gap: var(--spacings-small);
+        }
+        &-btn{
+            padding: var(--paddings-2xs) var(--paddings-section);
+        }
+    }
+}
+
+.price__free {
+    max-width: 1210px;
+    width: 1210px;
+    background-color: var(--colors-primary);
+    border-radius: 100px;
+    animation: pulse-fast 2s infinite;
+
+    &-box{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: var(--spacings-xl);
+        
+        &-btn {
+            padding-bottom: var(--paddings-xs);
+        }
+    }
+
+    &-text {
+        padding-top: var(--paddings-xl);
+        font-size: var(--size-xxl);
+        font-family: "Great Vibes";
+        color: var(--colors-black);
+        
+        @include tab-md {
+            font-size: var(--size-l);
+        }
+    }
+
+    &-btn {
+        max-width: 300px;
+        background-color: var(--colors-black);
+    }
+
+    @include desk-m {
+        max-width: 994px;
+        width: 994px;
+    }
+
+    @include tab-md {
+        max-width: 640px;
+        width: 640px;
+        
+    }
+
+    @include tab-m {
+        max-width: 375px;
+        width: 375px;
+    }
+    
+    @include mob-m {
+        max-width: 350px;
+        width: 350px;
+    }
+
+    @keyframes pulse-fast {
+        0% {
+            transform: scale(1)
+        }
+        50% {
+            transform: scale(0.9);
+        }
+        100% {
+            transform: scale(1);
+        }
+    }
+}

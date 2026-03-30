@@ -1,0 +1,114 @@
+@use "/src/style/mixins.scss" as *;
+
+.modal {
+    display: none;
+    z-index: 100;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: var(--padding-xxm);
+    overflow: auto;
+
+    &__wrapper {
+        position: relative;
+        max-width: 480px;
+        max-height: 90vh;
+        background-color: var(--colors-white);
+        text-align: center;
+        margin: auto;
+        border-radius: var(--roundings-btns);
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+    }
+
+    &.active {
+        display: flex;
+    }
+
+    &__header {
+        display: flex;
+        justify-content: right;
+        flex-shrink: 0;
+    }
+
+    &__close {
+        background-color: transparent;
+    }
+}
+
+.modal {
+
+    &__title {
+        padding: var(--paddings-xl) 0;
+        font-size: var(--size-xl);
+        font-family: "Great Vibes";
+        color: var(--colors-primary);
+    }
+
+    &__subtitle {
+        color: var(--colors-gray);
+    }
+    
+    &__rectangle {
+        height: 1px;
+        width: 460px;
+        background-color: var(--colors-gray-light);
+        border-radius: var(--roundings-rect);
+    }
+
+    &__content {
+        padding-bottom: var(--paddings-xl);
+    }
+}
+
+.modal__form {
+    padding: var(--paddings-xs) 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacings-xs);
+
+    &-input {
+        height: 30px;
+        width: 200px;
+        color: (--colors-primary);
+        background-color: var(--colors-gray-light);
+        border: none;
+        border-radius: 4px;
+        text-align: center;
+    }
+
+    &-select {
+        height: 30px;
+        width: 200px;
+        color: (--colors-primary);
+        background-color: var(--colors-gray-light);
+        border: none;
+        border-radius: 4px;
+        text-align: center;
+
+        &-option {
+            color: (--colors-primary);
+            background-color: var(--colors-gray-light);
+            border: none;
+            border-radius: 4px;
+            text-align: center;
+        }
+    }
+    &__submit {
+        transition: opacity 0.3s ease;
+        &:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            background-color: #ccc;
+            color: #666;
+            }
+        &:not(:disabled):hover {
+            opacity: 0.9;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            }
+    }
+
+}

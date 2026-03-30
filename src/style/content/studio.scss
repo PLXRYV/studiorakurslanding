@@ -1,0 +1,113 @@
+@use "/src/style/mixins.scss" as *;
+
+.studio {
+    background-color: var(--colors-black);
+    &__container{
+        display: flex;
+        justify-content: space-between;
+        @include tab-md {
+            justify-content: center;
+        }
+    }
+    &__container-box{
+        max-width: 650px;
+        padding: var(--paddings-xxl) 0 var(--paddings-2xxl) var(--paddings-xxl);
+        @include tab-md {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                padding: var(--paddings-xxl) 0 var(--paddings-2xxl) 0;
+            }
+
+        @include tab-sm {
+            max-width: 370px;
+        }
+        
+        @include mob-m {
+            max-width: 340px;
+        }
+
+    }
+    &__title{
+        padding-top: var(--paddings-xxl);
+        @include tab-md {
+            text-align: center;
+        }
+    }
+    &__description{
+        padding-top: var(--paddings-xs);
+        text-align: left;
+        &-text{
+            color: var(--colors-white);
+
+            @include tab-m {
+                font-size: var(--size-s);
+            }
+        }
+        @include tab-md {
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            align-items: center;
+        }
+    }
+    &__benefits{
+        padding-top: var(--paddings-xxl);
+        transition: 0.4s ease;
+        &-title{
+            span{
+                padding-left: var(--paddings-s);
+                color: var(--colors-primary);
+                font-weight: var(--font-weight-bold);
+            }
+            @include tab-md {
+                text-align: center;
+            }
+        }
+        &-text{
+            color: var(--colors-white);
+            @include tab-md {
+                text-align: center;
+            }
+        }
+        &-image {
+            transform:translate(50px, 100px);
+            max-width: 620px;
+            max-height: 790px;
+            border-radius: 20px;
+            @include desk-m {
+                transform:translate(0px, 200px);
+                max-width:440px;
+                max-height: 610px;
+            }
+            @include tab-md {
+                    transform:translate(0px, 0px);
+                    max-width:440px;
+                    max-height: 610px;
+                    display: none;
+                } 
+        }
+        &:hover{
+            transform: scale(1.1);
+            @include tab-sm {
+                transform: none;
+            }
+        }
+    }
+}
+
+.studio__mobile-image {
+    @media (min-width: 994px){
+        display:none;
+    }
+    @include tab-md {
+        display:flex;
+        padding: var(--paddings-xxl) 0 var(--paddings-2xxl) 0;
+        border-radius: 200px;
+    }
+    @include tab-sm {
+        max-width: 340px;
+        max-height: 510px;
+        padding: var(--paddings-xl) 0 var(--paddings-xl) 0;
+        }   
+}

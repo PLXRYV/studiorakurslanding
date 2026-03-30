@@ -1,0 +1,50 @@
+@use "/src/style/mixins.scss" as *;
+
+.main { 
+    &__content {
+        display: flex;
+        flex-direction: column;
+        max-width: 800px;
+        margin: 0 auto;
+        text-align: center;
+    }
+    &__title {
+        padding: var(--paddings-section) var(--paddings-xxl);
+        &-content {
+            display: flex;
+            flex-direction:column;
+            color: var(--colors-primary);
+            font-size: var(--size-xxl);
+            font-weight: var(--font-weight-regular);
+            font-family: "Great Vibes";
+            span {
+            color: var(--colors-white);
+            padding-top: var(--paddings-2xxl);
+            }
+        }
+        @include tab-sm {
+            padding: var(--paddings-2xxl) var(--paddings-2xs) 0;
+        }
+    }
+    &__subtitle {
+        padding-top: var(--paddings-xxl);
+        color: var(--colors-white);
+        font-size: var(--size-2m);
+    }
+}
+
+.main {
+    &__button{
+        display: flex;
+        justify-content: center;
+        padding: var(--paddings-l) 0 276px 0;
+        gap: var(--spacings-xs);
+        &-price{
+            padding: var(--paddings-2xs) var(--paddings-xxl);
+            background-color: transparent;
+            color: var(--colors-white);
+            border: 1px solid var(--colors-white);
+        }
+    }
+}
+

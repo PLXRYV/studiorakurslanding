@@ -1,0 +1,153 @@
+@use "/src/style/mixins.scss" as *;
+
+.footer {
+  padding: var(--paddings-section) 0 var(--paddings-l);
+  background-color: var(--colors-black);
+
+  &__container {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__box {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacings-m);
+  }
+
+  &__box-text {
+    color: var(--colors-white);
+    opacity: 0.5;
+    transition: all 0.6s;
+    transform: scale(1);
+
+    &:hover {
+      opacity: 1;
+      transform: scale(1.04);
+    }
+    @include mob-m {
+        transform: none;
+        opacity: 1;
+        font-size: var(--size-s);
+    }
+  }
+
+  &__navigation-site {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  &__social {
+    display: flex;
+    align-items: center;
+    gap: var(--spacings-xs);
+
+    a {
+      opacity: 0.5;
+      transition: all 0.6s;
+      transform: scale(1);
+
+      &:hover {
+        opacity: 1;
+        transform: scale(1.05);
+      }
+      @include mob-m {
+        transform: none;
+        opacity: 1;
+        font-size: var(--size-s);
+    }
+    }
+  }
+
+  &__navigation {
+    display: flex;
+    @include tab-md{
+        justify-content: left;
+    }
+  }
+
+  &__info-title {
+    color: var(--colors-white);
+    white-space: nowrap;
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacings-xs);
+    padding: 0 var(--paddings-xl);
+
+    &-text {
+      display: flex;
+      align-items: center;
+      color: var(--colors-white);
+    }
+
+    li {
+      white-space: nowrap;
+    }
+    @include tab-sm {
+        padding: 0;
+    }
+  }
+
+  &__info-link {
+    a {
+        display: flex;
+        align-items: center;
+        color: var(--colors-white);
+        text-decoration: none;
+        opacity: 0.5;
+        transition: all 0.3s;
+
+      &:hover {
+        opacity: 1;
+      }
+      @include tab-sm {
+        font-size: var(--size-s);
+      }
+
+      @include mob-m {
+        transform: none;
+        opacity: 1;
+    }
+    }
+    @include mob-m {
+        transform: none;
+        opacity: 1;
+        font-size: var(--size-s);
+    }
+  }
+
+  &__newsletter-text {
+    padding: var(--padding-m) 0 0;
+    color: var(--colors-white);
+    opacity: 0.5;
+  }
+
+  &__mail {
+    color: var(--colors-white);
+  }
+}
+
+.footer__copyright {
+  display: flex;
+  padding-top: var(--paddings-xl);
+  &-text {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--spacings-small);
+    color:var(--colors-primary);
+  }
+}
+
+.review {
+    @include tab-md {
+        display:none;
+    }
+}
+
+.review__box-text {
+    color: var(--colors-white);
+}

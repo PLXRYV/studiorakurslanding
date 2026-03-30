@@ -1,0 +1,55 @@
+@use "/src/style/mixins.scss" as*;
+
+.header__bg {
+    background: url("/src/images/header/headerBg.jpg") center center no-repeat;
+    background-size: cover;
+}
+
+.header {
+    &__menu{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: var(--paddings-2xs);
+    }
+
+    &__social {
+    display: flex;
+    align-items: center;
+    gap: var(--spacings-xs);
+
+        a p {
+        opacity: 0.5;
+        transition: all 0.6s;
+        transform: scale(1);
+
+            &:hover {
+            opacity: 1;
+            transform: scale(1.05);
+            }
+        }
+    }
+}
+
+.nav {
+    &__menu {
+        display: flex;
+        gap: var(--spacings-2xxl);
+
+        &-item__link {
+            color: var(--colors-white);
+            font-size: var(--size-2m);
+            font-weight: var(--font-weight-m);
+            transition: 0.4s;
+            &:hover {
+                color: var(--colors-primary)
+            }
+            @include desk-sm {
+                font-size: var(--size-2s);
+            }
+        }
+    }
+    @include tab-md {
+        display:none;
+    }
+}

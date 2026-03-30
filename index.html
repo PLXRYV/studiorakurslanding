@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ru"> 
+  <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Студия танца "Ракурс"</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="/src/images/header/favicon.ico" />
+    <link rel="stylesheet" href="/src/style/style.scss">
+  </head>
+    <body>
+      <div class="wrapper">
+        <div class="header__bg">
+          <header class="header">
+            <div class="container">
+              <div class="header__inner">
+                <div class="header__menu">
+                  <a href="/index.html" class="logo">
+                    <img class="logo__img" src="/src/images/header/logo.svg" alt="Logo of cite">
+                  </a>
+                  <nav class="nav">
+                    <ul class="nav__menu">
+                      <li class="nav__menu-item">
+                        <a href="#about" class="nav__menu-item__link">О нас</a>
+                      </li>
+                      <li class="nav__menu-item">
+                        <a href="#price" class="nav__menu-item__link">Прайс</a>
+                      </li>
+                      <li class="nav__menu-item">
+                        <p class="nav__menu-item__link">8(905) 869-99-29</p>
+                      </li>
+                      <li class="nav__menu-item">
+                        <a href="https://yandex.ru/maps/47/nizhny-novgorod/?ll=44.065317%2C56.354203&mode=poi&poi%5Bpoint%5D=44.064727%2C56.354213&poi%5Buri%5D=ymapsbm1%3A%2F%2Forg%3Foid%3D244778558429&z=18" class="nav__menu-item__link">г.Бор ул.Первомайская 10/3</a>
+                      </li>
+                    </ul>
+                  </nav>
+                  <div class="header__social">
+                    <a href="https://vk.com/dance_rakyrs_bor" class="header__info-link">
+                      <img src="/src/images/header/vk.svg" alt="image vk">
+                    </a>
+                    <a href="https://t.me/rakyrs_bor52" class="header__info-link">
+                      <img src="/src/images/header/telegram.svg" alt="image telegram">
+                    </a>
+                    <a href="https://www.instagram.com/rakyrs_studio52?igsh=MWY2OXc0ejV6bWphag%3D%3D&utm_source=qr" class="header__info-link">
+                      <img src="/src/images/header/instagram.svg" alt="image instagram">
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="modal">
+            <div class="modal__wrapper">
+              <div class="modal__header">
+                <button class="modal__close">
+                  <img class="modal__close-icon" data-svg-fill="false" src="src/images/header/closeBtn.svg" alt="Close modal">
+                </button>
+              </div>
+              <div class="modal__content">
+                <h2 class="modal__title">Запись на пробное занятие</h2>
+                <p class="modal__subtitle">Вы можете записаться по телефону</p>
+                <a class="modal__subtitle">8(905) 869-99-29</a>
+                <p class="modal__subtitle">или оставить свою заявку</p>
+                <form class="modal__box"  action="https://formspree.io/f/mqedylan" method="POST">
+                  <div class="modal__form">
+                    <input class="modal__form-input" type="text" name="name" placeholder="Ваше имя">
+                    <input class="modal__form-input" type="tel" name="phone" placeholder="Ваш телефон">
+                      <select class="modal__form-select" name="course">
+                        <option class="modal__form-select-option" value disabled selected>Направление</option>
+                        <option class="modal__form-select-option" value="классический">Классический танец</option>
+                        <option class="modal__form-select-option" value="современный">Современный танец</option>
+                        <option class="modal__form-select-option" value="растяжка">Растяжка</option>
+                      </select>
+                      <button class="form__submit" type="submit">отправить</button>
+                  </div>
+                </form>
+                <p class="modal__subtitle"> а также написать нам в соц.сетях.</p>
+              </div>
+              <div class="modal__rectangle"></div>
+              <div class="modal__footer">
+                <p class="modal__footer-text">Наши соц сети</p>
+                <div class="modal__footer-social">
+                  <a class="modal__footer-link" href="https://vk.com/dance_rakyrs_bor">
+                    <img class="modal__social-link-img" src="src/images/header/vk.svg" alt="vk icon">
+                  </a>
+                  <a class="modal__footer-link" href="https://t.me/rakyrs_bor52">
+                    <img class="modal__social-link-img" src="src/images/header/telegram.svg" alt="telegram icon">
+                  </a>
+                  <a class="modal__footer-link" href="https://www.instagram.com/rakyrs_studio52?igsh=MWY2OXc0ejV6bWphag%3D%3D&utm_source=qr">
+                    <img class="modal__social-link-img" src="src/images/header/instagram.svg" alt="instagram icon">
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+            </div>
+          </header>
+          <main class="main">
+            <div class="container">
+              <div class="main__content">
+                <div class="main__title">
+                  <h1 class="main__title-content">
+                    Хореографическая студия
+                    <span>"Ракурс"</span>
+                  </h1>
+                  </div>
+                  <p class="main__subtitle">
+                    Студия танца «Ракурс» приглашает на индивидуальные и групповые занятия детей и взрослых.
+                  </p>
+                <div class="main__button">
+                  <button class="main__button-call buttonModal">записаться</button>
+                  <a href="#price"><button class="main__button-price">прайс</button></a>
+                </div>
+              </div>
+            </div>
+          </main>
+        </div>
+        <!--about-->
+        <section id="about" class="about">
+          <div class="container">
+            <div class="about__title">
+              <h2 class="about__title-text title">О <span>нас</span></h2>
+              <div class="rectangle"></div>
+            </div>
+            
+            <div class="about__info">
+              <ul class="about__list">
+                <!--1 card-->
+                <li class="about__list-item">
+                  <img class="about__list-item-image" src="/src/images/about/aboutCardFirst.jpg">
+                  <div class="about__list-item-box">
+                    <!-- <h4 class="about__list-item-text">Name</h4> -->
+                    <p class="about__list-item-description"><span class="title">Наша хореографическая студия</span> — это больше, чем просто уроки танцев. 
+                      Это волшебный мир, где каждый ребенок раскрывает свой талант, обретает уверенность в себе и находит настоящих друзей.</p>
+                  </div>
+                </li>
+                <!--2 card-->
+                <li class="about__list-item">
+                  <img class="about__list-item-image" src="/src/images/about/aboutCardSecond.jpg">
+                  <div class="about__list-item-box">
+                    <p class="about__list-item-description"><span class="title">Мы создали пространство</span>, где царит атмосфера творчества, радости и взаимного уважения.</p>
+                  </div>
+                </li>
+                <!--3 card-->
+                <li class="about__list-item">
+                  <img class="about__list-item-image" src="/src/images/about/aboutCardThirth.jpg">
+                  <div class="about__list-item-box">
+                    <p class="about__list-item-description"><span class="title">Наша цель</span> — воспитать гармоничную личность через любовь к танцу и искусству.</p>
+                  </div>
+                </li>
+                <!--4 card-->
+                <li class="about__list-item">
+                  <img class="about__list-item-image" src="/src/images/about/aboutCardFourth.jpg">
+                  <div class="about__list-item-box">
+                    <p class="about__list-item-description"><span class="title">Под руководством опытных</span> и чутких педагогов ваши дети не только осваивают 
+                      технику современных и классических направлений, но и учатся работать в команде, дисциплине и артистизму.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            
+          </div>
+        </section>
+
+        <section class="studio">
+          <div class="container">
+            <div class="studio__container">
+            <div class="studio__container-box"> 
+              <div class="studio__title">
+                <h4 class="title">О руководителе</h4>
+              </div>
+              <div class="studio__description">
+                <p class="studio__description-text">Меня зовут Анастасия и я являюсь руководителем хореографической студии «Ракурс». 
+                  Для меня хореограф - не просто профессия, это язык , на котором я говорю с детства. 
+                  За моими плечами многолетний опыт работы в качестве танцора в нескольких коллективах и более 4х лет преподавания. 
+                  Моя главная роль - не танцор, а наставник. Моей задачей является не просто научить движениям, а помочь сиять, дать почувствовать уверенность в своем теле, радость от музыки. 
+                  На своих занятиях я создаю атмосферу поддержки и творчества. Я учу не только хореографии, но и дисциплине, работе в команде и умению не сдаваться. 
+                </p>
+                <img class="studio__benefits-image studio__mobile-image" src="/src/images/studio/headmaster.jpg" alt="Studio image">
+              </div>
+              <div class="studio__benefits">
+                <h5 class="studio__benefits-title title">
+                  Индивидуальный подход
+                </h5>
+                  <p class="studio__benefits-text">Уделяю внимание и помогаю каждому на занятии. 
+                  </p>
+              </div>
+              <div class="horizon__rectangle"></div>
+              <div class="studio__benefits">
+                <h5 class="studio__benefits-title title">
+                  Многолетний опыт преподавания
+                </h5>
+                  <p class="studio__benefits-text">
+                    За моими плечами большое количество опыта в разных танцевальных направлениях.
+                  </p>
+              </div>
+              <div class="horizon__rectangle"></div>
+              <div class="studio__benefits">
+                <h5 class="studio__benefits-title title">
+                  Атмосфера и безопасность
+                </h5>
+                  <p class="studio__benefits-text">
+                    В моем пространстве уделяется внимание правильной технике, чтобы танцы укрепляли здоровье, не вредили. 
+                    А так же мое пространство - это место, в котором о Вас заботятся всесторонне. 
+                  </p>
+              </div>
+              <div class="horizon__rectangle"></div>
+            </div>
+              <img class="studio__benefits-image" src="/src/images/studio/headmaster.jpg" alt="Studio image">
+            </div>
+          </div>
+        </section>
+        <section class="emtpy">
+
+        </section>
+        <section id="price" class="price">
+          <div class="container">
+            <div class="price__container">
+              <div class="price__title">
+                <h5 class="title">Прайс</h5>
+                <div class="rectangle"></div>
+              </div>
+
+              <div class="price__cards-box">
+              <div class="price__pass">
+                <div class="price__pass-card">
+                  <div class="price__pass-card-name">
+                    <p class="price__name">Абонемент 8 занятий</p>
+                  </div>
+                  <div class="price__pass-card-value">
+                    <p class="price__value"><del style="color: var(--colors-primary);">3300</del>2800<span>руб/месяц</span></p>
+                    <img class="price__flame-image" src="/src/images/price/flame.svg">
+                  </div>
+                  <div class="price__pass-card-description">
+                    <div class="price__description-box">
+                    <img src="/src/images/price/check.svg">
+                    <p class="price__description">Посещение занятий 2 раза в неделю по расписанию</p>
+                    </div>
+                    <div class="price__description-box">
+                    <img src="/src/images/price/check.svg">
+                    <p class="price__description">Групповое занятие</p>
+                    </div>
+                    <div class="price__pass-card-button">
+                      <button class="price__description-btn buttonModal">записаться</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="price__pass middle">
+                <div class="price__pass-card">
+                  <div class="price__pass-card-name">
+                    <p class="price__name">Абонемент 12 занятий</p>
+                  </div>
+                  <div class="price__pass-card-value">
+                    <p class="price__value"><del style="color: var(--colors-primary);">4500</del>3200<span>руб/месяц</span></p>
+                    <img class="price__flame-image" src="/src/images/price/flame.svg">
+                  </div>
+                  <div class="price__pass-card-description">
+                    <div class="price__description-box">
+                    <img src="/src/images/price/check.svg">
+                    <p class="price__description">Посещение занятий 3 раза в неделю по расписанию </p>
+                    </div>
+                    <div class="price__description-box">
+                    <img src="/src/images/price/check.svg">
+                    <p class="price__description">Групповое занятие</p>
+                    </div>
+                    <div class="price__pass-card-button">
+                      <button class="price__description-btn buttonModal">записаться</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="price__pass">
+                <div class="price__pass-card">
+                  <div class="price__pass-card-name">
+                    <p class="price__name">Индивидуальное занятие</p>
+                  </div>
+                  <div class="price__pass-card-value">
+                    <p class="price__value"><del style="color: var(--colors-primary);">2500</del>1500<span>руб/посещение</span></p>
+                    <img class="price__flame-image" src="/src/images/price/flame.svg">
+                  </div>
+                  <div class="price__pass-card-description">
+                    <div class="price__description-box">
+                    <img src="/src/images/price/check.svg">
+                    <p class="price__description">Посещение занятия по индивидуальному расписанию</p>
+                    </div>
+                    <div class="price__description-box">
+                    <img src="/src/images/price/check.svg">
+                    <p class="price__description">Возможность продления в абонемент со скидкой</p>
+                    </div>
+                    <div class="price__pass-card-button">
+                      <button class="price__description-btn buttonModal">записаться</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="price__pass">
+                <div class="price__pass-card">
+                  <div class="price__pass-card-name">
+                    <p class="price__name">Разовое занятие</p>
+                  </div>
+                  <div class="price__pass-card-value">
+                    <p class="price__value"><del style="color: var(--colors-primary);">700</del>500<span>руб/посещение</span></p>
+                    <img class="price__flame-image" src="/src/images/price/flame.svg">
+                  </div>
+                  <div class="price__pass-card-description">
+                    <div class="price__description-box">
+                    <img src="/src/images/price/check.svg">
+                    <p class="price__description">Посещение занятия по расписанию группы</p>
+                    </div>
+                    <div class="price__description-box">
+                    <img src="/src/images/price/check.svg">
+                    <p class="price__description">Возможность продления в абонемент со скидкой</p>
+                    </div>
+                    <div class="price__pass-card-button">
+                      <button class="price__description-btn buttonModal">записаться</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              
+
+            </div>
+
+            <div class="price__free">
+                <div class="price__free-box">
+                  <p class="price__free-text">Пробное занятие - бесплатно!</p>
+                  <div class="price__free-box-btn">
+                    <button class="price__free-btn buttonModal">записаться на пробное</button>
+                  </div>
+                </div>
+              </div>
+
+          </div>
+        </section>
+        <footer class="footer">
+    <div class="container">
+      <div class="footer__container">
+        <div class="footer__box">
+          <div>
+            <img src="/src/images/footer/logo.svg" alt="Logo of site">
+          </div>
+          <p class="footer__box-text">
+            Раскрываем таланты.<br>Создаём движение.
+            </p>
+          <div class="footer__social">
+            <a href="#" class="footer__info-link">
+              <img src="/src/images/footer/vk.svg" alt="image vk">
+            </a>
+            <a href="https://t.me/rakyrs_bor52" class="footer__info-link">
+              <img src="/src/images/footer/telegram.svg" alt="image telegram">
+            </a>
+            <a href="https://www.instagram.com/rakyrs_studio52?igsh=MWY2OXc0ejV6bWphag%3D%3D&utm_source=qr" class="footer__info-link">
+              <img src="/src/images/footer/instagram.svg" alt="image instagram">
+            </a>
+          </div>
+          <p href="#" class="footer__mail">
+                  rakursstudio52@yandex.ru</p>
+        </div>
+        <div class="footer__navigation">
+          <div class="footer__navigation-site">
+            <ul class="footer__info">
+              <li class="footer__info-title">
+                <p>Адрес</p>
+              </li>
+              <li class="footer__info-link">
+                <a href="https://yandex.ru/maps/47/nizhny-novgorod/?ll=44.065317%2C56.354203&mode=poi&poi%5Bpoint%5D=44.064727%2C56.354213&poi%5Buri%5D=ymapsbm1%3A%2F%2Forg%3Foid%3D244778558429&z=18">г.Бор<br>ул.Первомайская 10/3</a>
+              </li>
+              <li class="footer__info-title">
+                <p>Контакты</p>
+              </li>
+              <li class="footer__info-link">
+                <p class="footer__info-text">
+                  8(905) 869-99-29<p>
+              </li>
+            </ul>
+          </div>
+          <div class="review">
+          <div class="review__box">
+            <p class="review__box-text">Оставьте свой отзыв</p>
+          </div>
+        <div style="width:560px;height:400px;overflow:hidden;position:relative;">
+          <iframe style="width:100%;height:100%;border:1px solid #e6e6e6;border-radius:8px;box-sizing:border-box" src="https://yandex.ru/maps-reviews-widget/244778558429?comments">
+            </iframe>
+            <a href="https://yandex.ru/maps/org/rakurs/244778558429/" target="_blank" style="box-sizing:border-box;text-decoration:none;color:#b3b3b3;font-size:10px;font-family:YS Text,sans-serif;padding:0 20px;position:absolute;bottom:8px;width:100%;text-align:center;left:0;overflow:hidden;text-overflow:ellipsis;display:block;max-height:14px;white-space:nowrap;padding:0 16px;box-sizing:border-box">Ракурс на карте Бора — Яндекс Карты</a>
+          </div>
+        </div>
+        </div>
+        </div>
+        <div class="footer__copyright">
+          <p class="footer__copyright-text">
+            © 2026 Designed & developed <span>by: Vorobiev Yaroslav</span>
+          </p>
+        </div>
+        </div>
+      </footer>
+      <script src="/src/js/modalForm.js"></script>
+      <script src="/src/js/modal.js"></script>
+    </body>
+</html>

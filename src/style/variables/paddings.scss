@@ -1,0 +1,17 @@
+@use "/src/style/mixins.scss" as *;
+
+:root {
+    --paddings-section: 100px;
+    --paddings-l: 80px;
+    --paddings-2xxl: 70px;
+    --paddings-xxl: 50px;
+    --paddings-xl: 40px;
+    --paddings-l: 30px;
+    --paddings-xs: 26px;
+    --paddings-2xs: 10px;
+    --paddings-s: 5px;
+
+    @include tab-md{
+        --paddings-xl: 25px;
+    }
+}
